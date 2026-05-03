@@ -1,0 +1,61 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #ffffff;
+}
+
+.container {
+  text-align: center;
+  padding: 20px;
+}
+
+.title {
+  font-size: 40px;
+  font-weight: bold;
+  color: #111;
+}
+
+.subtitle {
+  margin-top: 10px;
+  font-size: 16px;
+  color: #666;
+}
+
+.download-btn {
+  margin-top: 30px;
+  display: inline-block;
+  padding: 15px 35px;
+  background: #e96701;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  border-radius: 10px;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.download-btn:hover {
+  background: #cf5d00;
+  transform: scale(1.05);
+}
+
+/* 📱 Mobile responsiveness */
+@media (max-width: 600px) {
+  .title {
+    font-size: 30px;
+  }
+
+  .download-btn {
+    width: 80%;
+    font-size: 16px;
+  }
+}
